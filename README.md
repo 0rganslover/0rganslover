@@ -1,7 +1,7 @@
 
-  <img src= https://postimg.cc/8s4N3tr8 width ="500">
+  <div align="center">
+  <img src="https://i.postimg.cc/8s4N3tr8/YOUR-IMAGE.gif" width="700">
 </div>
-<div align="center">
 
 <a href="https://organslover.atabook.org">𝓪𝓽𝓪</a>
 <a href="https://0rganslover.straw.page">𝒔𝒕𝒓𝒂𝒘</a>
